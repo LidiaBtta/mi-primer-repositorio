@@ -14,8 +14,8 @@ int main(void){
      else
         c3++;
 }}
-printf("%d",c1);
-printf("%d",c2);
-printf("%d",c3);
+        printf("%d",c1);
+        printf("%d",c2);
+        printf("%d",c3);
 return 0;
 }
